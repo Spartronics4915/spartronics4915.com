@@ -9,7 +9,10 @@
     return queryCollection('content').path(route.path).first()
   })
 
-console.log(route.path)
+  console.log(route.path)
+  useSeoMeta({
+    title: page.value?.title
+  })
 
   if (!page.value) {
     throw createError({ statusCode: 404, statusMessage: 'Page not found' + route.path, fatal: true })
