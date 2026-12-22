@@ -24,7 +24,9 @@
     }
     video {
         width: 100vw;
+        max-height: 80vh;
         filter: brightness(80%);
+        object-fit: cover;
     }
 </style>
 

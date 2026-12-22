@@ -32,6 +32,15 @@
     a:hover {
         text-shadow: 0.5px 0 0 var(--secondary-font), -0.5px 0 0 var(--secondary-font);
     }
+
+    .mobile .bar {
+        padding: 0.5rem;
+        gap: 1rem;
+        font-size: 1.25rem;
+    }
+    .mobile .sf_trans {
+        font-size: 2rem;
+    }
 </style>
 
 <script>
