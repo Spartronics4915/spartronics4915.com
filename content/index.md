@@ -18,7 +18,7 @@ We are builders, we are programmers, we are electricians, we are designers, we a
 ::
 
 
-::ContentArea{image="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSyPJxsP1bJ_Gc_5HGRYIikLKnCIJ4kfnnA81qHvbtwNnrBmrqmh7pU6wR6&s=10" title="Our Sponsors" href="/sponsors" right}
+::ContentArea{image="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSyPJxsP1bJ_Gc_5HGRYIikLKnCIJ4kfnnA81qHvbtwNnrBmrqmh7pU6wR6&s=10" title="Our Sponsors" href="/sponsors" right=true}
 
 Spartronics relies on community support to teach, build, and compete every season. We would like to thank every sponsor and donor for helping us fufill our mission. Thank you!
 

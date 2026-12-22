@@ -14,7 +14,7 @@
           class: computed(()=>useWindowSize().width.value < 1000 ? "mobile" : "")
         }
       })
-    }
+    },
   }
 
 </script>

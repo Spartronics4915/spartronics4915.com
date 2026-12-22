@@ -49,13 +49,11 @@ body {
 .c,
 .cx {
     justify-content: center;
-    text-align: center;
 }
 
 .c,
 .cy {
     align-items: center;
-    text-align: center;
 }
 
 .row {

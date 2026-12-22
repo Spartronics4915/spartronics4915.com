@@ -5,8 +5,10 @@
                 <div>{{ title }}</div>
             </h1>
         </NuxtLink>
-        <div>
-            <slot/>
+        <div class="f col cx">
+            <div>
+                <slot/>
+            </div>
         </div>
     </div>
 </template>
@@ -17,16 +19,20 @@
     }
     h1 {
         min-height: 10rem;
-        width: 20vw;
+        width: 30vw;
         min-width: 10rem;
-        max-width: 20rem;
+        max-width: 30rem;
         background-size: cover;
         background-position: center;
         background-repeat: no-repeat;
         padding: 1rem;
+        border-radius: 2rem 0 2rem 0;
+        corner-shape: bevel;
     }
     h1 div {
-        filter: drop-shadow(0 0 1px rgba(0,0,0,0.3));
+        font-weight: bold;
+        filter: drop-shadow(0 0 2px rgba(0,0,0,0.4));
+        text-align: center;
     }
 </style>
 
