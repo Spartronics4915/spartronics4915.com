@@ -26,7 +26,7 @@
         background-position: center;
         background-repeat: no-repeat;
         padding: 1rem;
-        border-radius: 2rem 0 2rem 0;
+        border-radius: 0 2rem 0 2rem;
         corner-shape: bevel;
     }
     h1 div {

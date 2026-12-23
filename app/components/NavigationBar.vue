@@ -4,9 +4,9 @@
         <div class="flex-grow"/>
         <NuxtLink to="/our-history">Our History</NuxtLink>
         <NuxtLink to="/calendar">Calendar</NuxtLink>
-        <NuxtLink to="/sponsors">Sponsors</NuxtLink>
-        <NuxtLink to="/support-us">Donate</NuxtLink>
+        <NuxtLink to="/support-us">Sponsors</NuxtLink>
         <NuxtLink to="/join-us">Join Us</NuxtLink>
+        <Donate></Donate>
     </div>
 </template>
 

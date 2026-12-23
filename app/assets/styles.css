@@ -101,7 +101,7 @@ body {
 
 /*#endregion */
 
-button {
+button, .button {
     padding: 0rem 1rem;
     background-color: var(--accent-bg);
     color: var(--accent-font);
@@ -110,6 +110,13 @@ button {
     border-radius: 0 0.5rem;
     corner-shape: bevel;
     font-size: 1rem;
+}
+button.large, .button.large {
+    padding: 0.5rem 1.5rem;
+    border-radius: 0 1rem;
+    font-family: "SF TransRobotics", 'Times New Roman', Times, serif;
+    font-style: inherit;
+    font-size: 1.6rem;
 }
 
 a {
@@ -164,4 +171,8 @@ h5 {
 
 h6 {
     font-size: 1rem;
+}
+
+td {
+    border: 1px solid var(--main-font);
 }
