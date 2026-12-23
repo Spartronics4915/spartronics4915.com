@@ -2,9 +2,9 @@
     <div class="bar f cy">
         <NuxtLink class="sf_trans" to="/">Spartronics 4915</NuxtLink>
         <div class="flex-grow"/>
-        <NuxtLink to="/our-history">Our History</NuxtLink>
+        <NuxtLink to="/history">Our History</NuxtLink>
         <NuxtLink to="/calendar">Calendar</NuxtLink>
-        <NuxtLink to="/support-us">Sponsors</NuxtLink>
+        <NuxtLink to="/sponsors">Sponsors</NuxtLink>
         <NuxtLink to="/join-us">Join Us</NuxtLink>
         <Donate></Donate>
     </div>
